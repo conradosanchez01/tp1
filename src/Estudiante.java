@@ -5,43 +5,54 @@ public class Estudiante extends Persona
    private int materias;
  //constructor 
 
- public Estudiante (String nombre, String apellido, int edad,String documento, String carrera, 
- double promedio, int materias) 
-  {
+   public Estudiante (String nombre, String apellido, int edad,String documento, String carrera, 
+   double promedio, int materias) 
     // Llamamos al constructor de la clase base Persona
-    super(nombre, apellido, edad, documento );
+   {  
+       super(nombre, apellido, edad, documento );
        this.carrera = carrera;
        this.promedio = promedio;
        this.materias = materias;
-       this.documento = documento;
-  }
+   }
 
  //getters y setters 
- public string getcarrera() {
+
+
+
+  
+   
+   public String getCarrera() 
+   {
     return carrera;
- }
+   }
 
- public void setcarrera(string carrera){
+   public void setCarrera(String carrera)
+   {
     this.carrera=carrera;
- }
+   }
 
- public double getpromedio()
- {
+   public double getPromedio()
+   {
     return promedio;
- }
+   }
 
-  public void setpromedio( double promedio)
- {
+   public void setPromedio( double promedio)
+   {
     this.promedio=promedio;
- }
+   }
 
-    public int getMaterias() {
+    public int getMaterias() 
+    {
         return materias;
     }
 
-    public void setMaterias(int materias) {
+    public void setMaterias(int materias) 
+    {
         this.materias = materias;
     }
+
+
+   
 
 }
 

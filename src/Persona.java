@@ -1,29 +1,29 @@
-public class Persona {
+    public class Persona {
     
-    String nombre;
-    String apellido;
-    int edad;
-    string documento;
+    private String nombre;
+    private String apellido;
+    private int edad;
+    private String documento;
 
 
-    public Persona (string nombre, string apellido, int edad, string documento)
+    public Persona (String nombre, String apellido, int edad, String documento)
 
     {
         
         setNombre(nombre);     
         setApellido(apellido);
         setEdad(edad);
-        setdocumento(documento);
+        setDocumento(documento);
     }
 
 //getters y setters 
 
-public string getnombre()
+public String getNombre()
 {
     return nombre;
 }
 
-public void setnombre(string nombre)
+public void setNombre(String nombre)
 {
     if (nombre == null     )
     throw new IllegalArgumentException("el nombre no puede estar vacio");
@@ -45,6 +45,10 @@ public void setnombre(string nombre)
         this.apellido = apellido;
     }
 
+    public int getEdad() 
+    {
+    return edad;
+    }
 
     public void setEdad(int edad) 
     {
@@ -55,7 +59,13 @@ public void setnombre(string nombre)
         this.edad = edad;
     }
 
-        public void setdocumento(String documrnto) 
+
+    public String getDocumento() 
+    {
+        return documento;
+    }
+
+        public void setDocumento(String documento) 
     {
         if (documento == null || documento.trim().isEmpty()) 
         {
