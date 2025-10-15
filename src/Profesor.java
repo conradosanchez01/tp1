@@ -10,7 +10,7 @@ public class Profesor  extends Persona
   //constructor
   public Profesor (String nombre, String apellido,
    int edad, String documento, String especialidad, 
-   int añosExperiencia )
+   int añosExperiencia, List<String> materiasAsignadas )
   {
     super (nombre,apellido,edad,documento);
     this.especialidad = especialidad;
@@ -50,11 +50,11 @@ public class Profesor  extends Persona
    }
 
 
-   //asigna materia al profesor array
-  public void asignarMateria (String Materia )
+   // array??
+  public void asignarMateria ( Materia materia )
    {
     
-        this.materiasAsignadas.add (Materia);
+        this.materiasAsignadas = materia          ;
     
    }
 
