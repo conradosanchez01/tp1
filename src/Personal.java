@@ -1,11 +1,11 @@
-public class Persona1 extends Persona {
+public class Personal extends Persona {
     
     private String departamento;
     private String puesto;
     private String fechaIngreso;
 
 //constructor
-    public Persona1 (String nombre, String apellido, int edad, String documento,
+    public Personal (String nombre, String apellido, int edad, String documento,
      String departamento, String puesto, String fechaIngreso) 
 {
      super (nombre,apellido, edad,documento);
@@ -16,7 +16,7 @@ public class Persona1 extends Persona {
 
 }
 
-//getter y setter de Persona 1
+//getter y setter de Personal 
 
 public String getDepartamento() {
     return departamento;
